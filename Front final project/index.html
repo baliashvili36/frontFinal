@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Movies</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">🎬 <span>MinimalMovies</span></div>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="burger" id="burger">☰</div>
+</header>
+
+<main id="home">
+
+  <!-- Hero / Search Area -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Discover Your Next Favorite Movie</h1>
+      <p>Browse top rated films, trending hits and all-time favorites</p>
+      <div class="search-section">
+        <input type="text" id="searchInput" placeholder="Search movies...">
+        <i class="fas fa-search search-icon"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Genre Filter -->
+  <section class="genre-filter">
+    <button onclick="filterMovies('all')">All</button>
+    <button onclick="filterMovies('Action')">Action</button>
+    <button onclick="filterMovies('Drama')">Drama</button>
+    <button onclick="filterMovies('Comedy')">Comedy</button>
+    <button onclick="filterMovies('Sci-Fi')">Sci-Fi</button>
+  </section>
+
+  <!-- Movies Grid -->
+  <section class="movies" id="movies">
+    <p>Loading movies...</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-content about-modern">
+      <h2>About MinimalMovies</h2>
+      <p>
+        MinimalMovies is a sleek platform that helps you discover popular movies effortlessly.
+        Browse by genre, explore top hits, and stay updated with a clean, modern interface.
+      </p>
+      <div class="about-cards">
+        <div class="card">
+          <i class="fas fa-film"></i>
+          <h3>Extensive Library</h3>
+          <p>Thousands of movies from different genres at your fingertips.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-search"></i>
+          <h3>Smart Search</h3>
+          <p>Find your favorite movies instantly with our optimized search.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-star"></i>
+          <h3>Top Rated</h3>
+          <p>Check out ratings and reviews to pick the best movies to watch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-content contact-modern">
+      <h2>Contact Us</h2>
+      <p>We would love to hear from you! Reach us through any of the following channels:</p>
+      <div class="contact-cards">
+        <div class="card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>info@minimalmovies.com</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-phone"></i>
+          <h3>Phone</h3>
+          <p>+1 234 567 890</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-share-alt"></i>
+          <h3>Social</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Minimal Movies</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
